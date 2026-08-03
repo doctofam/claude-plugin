@@ -1,0 +1,20 @@
+{
+  "name": "doctofam",
+  "description": "Read-only clinic administration in Claude. Review safe clinic metadata, capacity, catalogs, calendar blocks and aggregate schedules without exposing patient or clinical data.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Doctofam LLC",
+    "email": "info@doctofam.com",
+    "url": "https://www.doctofam.com/"
+  },
+  "homepage": "https://www.doctofam.com/developers/#mcp",
+  "repository": "https://github.com/doctofam/claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "clinic-administration",
+    "availability",
+    "scheduling",
+    "procedure-catalog",
+    "operations"
+  ]
+}
